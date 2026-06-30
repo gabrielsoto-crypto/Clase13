@@ -1,0 +1,59 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #cccccc;
+  font-family: 'Courier New', monospace;
+}
+
+#contenedor {
+  width: 900px;
+  margin: 20px auto;
+  overflow: hidden;
+  /* sin bordes redondeados: estilo recto moderno */
+}
+
+header {
+  background-color: #ffffff;
+  color: #000000;
+  height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  letter-spacing: 5px;
+}
+
+#galeria {
+  width: 620px;
+  height: 600px;
+  background-color: #f0f0f0;
+  color: #000000;
+  float: left;
+  margin-top: 15px;
+  margin-right: 20px;
+  text-align: center;
+  padding-top: 10px;
+}
+
+#lateral-tienda {
+  width: 260px;
+  height: 600px;
+  background-color: #111111;
+  color: #ffffff;
+  float: right;
+  margin-top: 15px;
+  text-align: center;
+  padding-top: 10px;
+}
+
+footer {
+  background-color: #888888;
+  clear: both;
+  line-height: 60px;
+  text-align: center;
+  color: #ffffff;
+}
